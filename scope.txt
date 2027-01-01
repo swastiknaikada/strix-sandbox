@@ -1,0 +1,59 @@
+# Kommo — Vulnerability Disclosure Program (VDP)
+# Source: https://www.kommo.com/vulnerability-disclosure-program/
+# Retrieved: 2027-01-02 (snapshot: scope_vdp_raw.txt)
+# Reward: discretionary (no guaranteed bounty); submit to security@kommo.com
+
+IN SCOPE (authorized for testing):
+- https://www.kommo.com  (latest public web application)
+- API endpoints
+- Mobile applications
+- Authentication services
+- Public APIs — see https://developers.kommo.com/
+- Documented subdomains (*.kommo.com)
+- SaaS infrastructure explicitly controlled by the company
+- Publicly accessible services
+- Integrations operated by the company
+- AI-powered features and components (recommendation engines, automated
+  data processing, NLP modules)
+
+OUT OF SCOPE (do not report / do not do):
+- Findings from automated tools/scripts WITHOUT a working PoC demonstrating
+  actual exploitability
+- Missing best practices / missing HTTP headers (HSTS etc.)
+- Missing cookie flags on non-sensitive cookies
+- Insecure SSL/TLS ciphers without PoC
+- Simple IP or port scanning
+- Email security controls (SPF/DKIM/DMARC)
+- Clickjacking / self-XSS without PoC showing user impact beyond self
+- DNS records for internal hosts unless they expose sensitive info
+- Third-party products
+
+PROHIBITED TEST TYPES:
+- DoS / DDoS / brute force / password spraying / spam
+- Data tampering, dumping production databases
+- Credential-based attacks (stolen credentials, account takeover)
+- Social engineering / physical attacks
+- Unauthorized system access beyond minimum viable proof
+- Reconnaissance without proof of vulnerability (banner grabbing /
+  fingerprinting that does not lead to a proven vulnerability)
+- CAPTCHA bypass at scale
+- Automated high-volume prompt injection testing on AI features
+- Introducing malware, domain/email-based abuse, low-quality report flooding
+
+KEY RULES:
+- Stop testing once sufficient evidence to demonstrate the vulnerability
+  has been obtained.
+- Use exploits only to the extent necessary to confirm a vulnerability.
+- If you unintentionally access customer data: stop testing, do not copy
+  or further access the data, securely delete temporary copies.
+- Multiple accounts/tenants you control are allowed for authorization
+  testing, provided you do not intentionally access another customer's
+  real production data.
+- No public disclosure without Kommo's prior written approval.
+- Reports must include: affected product/service, vulnerability
+  description, reproduction steps or PoC, realistic attack scenario and
+  impact, suggested mitigation.
+
+# NOTE: "Documented subdomains (*.kommo.com)" is the literal scope wording.
+# Stick to assets that resolve from the public app / docs / crt.sh and are
+# actually kommo-controlled. Do not test third-party SaaS or shared infra.

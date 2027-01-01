@@ -1,0 +1,594 @@
+Vulnerability Disclosure Program
+— Kommo
+Please enable JavaScript in your browser settings. Otherwise you will not be able to use our service.
+Sign up
+Log in
+Email
+Password
+Show
+Hide
+Log in
+Continue with passkey
+Continue with Google
+Continue with Facebook
+Forgot password?
+Passkeys unavailable
+Your browser or device doesn't support passkeys. Please log in with a password.
+Close
+Authentication failed
+Please try again or log in with a password.
+Close
+Authentication failed
+Close
+Forgot password
+Invalid link
+Enter the email from your Kommo profile to get a new password reset link.
+Email
+Request password reset
+Send link
+< Back to log in
+Check your email
+We’ve emailed you instructions for resetting your password.
+Don't forget to check your spam folder.
+A new password reset link has been sent. If you can't find it, check your spam folder.
+< Back to log in
+Create new password
+Password
+Password of at least 8 characters
+Show
+Hide
+Confirm password
+Show
+Hide
+Change password
+Nicely done!
+Your password has been changed succesfully.
+Log in >
+2-step verification
+Enter the 6-digit code we sent to
+Enter the 6-digit code from your authenticator app
+Enter an unused backup code you saved during 2-step verification setup
+For your security, please enter a second one-time code to confirm it’s really you
+Confirm
+< Back to log in
+Didn’t receive a code?
+Resend
+You can request a new code in
+Can't use the email?
+Use backup code
+Can't use the app?
+Use backup code
+Can't find the code?
+Contact support
+If you can't use your selected verification method and don't have a backup code, contact our support team.
+Contact support
+< Go back
+Log in
+Start your 14-day trial
+You’ll get full access to all features and 10GB storage. No credit card required.
+Email
+Sign up
+Continue with Google
+Continue with Facebook
+By signing up, you agree to our
+Terms of Use
+and
+Privacy Policy
+Create your account
+Email
+Full name
+Password
+Password of at least 8 characters
+Show
+Hide
+Create an account
+By signing up, you agree to our
+Terms of Use
+and
+Privacy Policy
+Log in
+Start your 14-day trial
+You’ll get full access to all features and 10GB storage. No credit card required.
+Account name
+Account subdomain
+Create account
+Contact support
+Get premium help
+Hire an expert partner
+Product
+CRM platform
+Kommo overview
+CRM pipeline
+Chat inbox
+Salesbot
+Kommo AI
+Broadcasting
+Booking
+NEW
+Channels
+WhatsApp
+Instagram
+TikTok
+Facebook messenger
+Many more channels
+AI agents
+AI sales agent
+AI CRM assistant
+AI booking agent
+AI multiagents
+AI analyst
+Product updates
+Discover all new features and updates in Kommo.
+See all updates
+Resources
+Learn Kommo
+Kommo blog
+Discover new insights on marketing, sales, and business growth
+Knowledge base
+Get answers to your questions, from setup and billing to features and more
+Developer center
+Build custom integrations in our market place with the Kommo API
+Free tools
+WhatsApp link generator
+Create a link to invite potential clients to message you on WhatsApp
+WhatsApp QR generator
+Generate a QR code customers can scan to start chatting with you on WhatsApp
+WhatsApp pricing calculator
+Calculate WhatsApp Business messaging fees without doing the math yourself
+Partners
+Join an active community of 5,000+ partners. Learn, earn and grow your business with Kommo.
+Become a partner
+Industries
+Industry
+Beauty & Wellness
+Retail & Ecommerce
+Education
+Real Estate
+Digital & IT Services
+Other
+Industry type
+Beauty
+Healthcare
+Wellness & Entertainment
+Fitness Centers
+Industry type
+Retail
+Wholesale
+Manufacturing
+Food & Beverage
+Industry type
+Online Education
+Courses & Training
+Photography Education
+Industry type
+Real Estate Development
+Realtors & Brokers
+Property Management
+Property Finance
+Industry type
+Technology & IT
+Automation & Consulting
+Web Agencies
+Cybersecurity
+Industry type
+Event Management & Planning
+Vendor Management
+Travel & Tourism
+Non-profit & Community
+Customer case
+BioAge Skincare provided 24/7 customer service and increased sales by 30% with Kommo.
+Read the case
+Customer case
+Cosmichrome managed distributors in 6 markets with 60% boost in all business areas using Kommo.
+Read the case
+Customer case
+Brainshock’s online sommelier training went international using Kommo.
+Read the case
+Customer case
+GORO automated 80% of lead acquisition and boosted sales efficiency by 70% with Kommo.
+Read the case
+Customer case
+Benexia eliminated slow replies and increased sales by 67% with Kommo AI agent.
+Read the case
+Customer case
+Wedding.net fastened their workflow and shortened their sales cycle by 30% with Kommo.
+Read the case
+Pricing
+Product
+CRM platform
+Kommo overview
+CRM pipeline
+Chat inbox
+Salesbot
+Kommo AI
+Broadcasting
+Booking
+NEW
+Channels
+WhatsApp
+Instagram
+TikTok
+Facebook messenger
+Many more channels
+AI agents
+AI sales agent
+AI CRM assistant
+AI booking agent
+AI multiagents
+AI analyst
+Product updates
+Discover all new features and updates in Kommo.
+See all updates
+Resources
+Learn Kommo
+Kommo blog
+Discover new insights on marketing, sales, and business growth
+Knowledge base
+Get answers to your questions, from setup and billing to features and more
+Developer center
+Build custom integrations in our market place with the Kommo API
+Free tools
+WhatsApp link generator
+Create a link to invite potential clients to message you on WhatsApp
+WhatsApp QR generator
+Generate a QR code customers can scan to start chatting with you on WhatsApp
+WhatsApp pricing calculator
+Calculate WhatsApp Business messaging fees without doing the math yourself
+Partners
+Join an active community of 5,000+ partners. Learn, earn and grow your business with Kommo.
+Become a partner
+Industries
+Beauty & Wellness
+Retail & Ecommerce
+Education
+Real Estate
+Digital & IT Services
+Other
+Beauty
+Healthcare
+Wellness & Entertainment
+Fitness Centers
+Retail
+Wholesale
+Manufacturing
+Food & Beverage
+Online Education
+Courses & Training
+Photography Education
+Real Estate Development
+Realtors & Brokers
+Property Management
+Property Finance
+Technology & IT
+Automation & Consulting
+Web Agencies
+Cybersecurity
+Event Management & Planning
+Vendor Management
+Travel & Tourism
+Non-profit & Community
+Customer case
+BioAge Skincare provided 24/7 customer service and increased sales by 30% with Kommo.
+Read the case
+Customer case
+Cosmichrome managed distributors in 6 markets with 60% boost in all business areas using Kommo.
+Read the case
+Customer case
+Brainshock’s online sommelier training went international using Kommo.
+Read the case
+Customer case
+GORO automated 80% of lead acquisition and boosted sales efficiency by 70% with Kommo.
+Read the case
+Customer case
+Benexia eliminated slow replies and increased sales by 67% with Kommo AI agent.
+Read the case
+Customer case
+Wedding.net fastened their workflow and shortened their sales cycle by 30% with Kommo.
+Read the case
+View pricing plans
+Contact support
+Get premium help
+Hire an expert partner
+EN
+English
+Español (Latinoamérica)
+Português (BR)
+Bahasa Indonesia (ID)
+Turkish (TR)
+Product
+CRM platform
+Kommo overview
+CRM pipeline
+Chat inbox
+Salesbot
+Kommo AI
+Broadcasting
+Booking
+NEW
+Channels
+WhatsApp
+Instagram
+TikTok
+Facebook messenger
+Many more channels
+AI agents
+AI sales agent
+AI CRM assistant
+AI booking agent
+AI multiagents
+AI analyst
+Product updates
+Discover all new features and updates in Kommo.
+See all updates
+Resources
+Learn Kommo
+Kommo blog
+Discover new insights on marketing, sales, and business growth
+Knowledge base
+Get answers to your questions, from setup and billing to features and more
+Developer center
+Build custom integrations in our market place with the Kommo API
+Free tools
+WhatsApp link generator
+Create a link to invite potential clients to message you on WhatsApp
+WhatsApp QR generator
+Generate a QR code customers can scan to start chatting with you on WhatsApp
+WhatsApp pricing calculator
+Calculate WhatsApp Business messaging fees without doing the math yourself
+Partners
+Join an active community of 5,000+ partners. Learn, earn and grow your business with Kommo.
+Become a partner
+Industries
+Beauty & Wellness
+Retail & Ecommerce
+Education
+Real Estate
+Digital & IT Services
+Other
+Beauty
+Healthcare
+Wellness & Entertainment
+Fitness Centers
+Retail
+Wholesale
+Manufacturing
+Food & Beverage
+Online Education
+Courses & Training
+Photography Education
+Real Estate Development
+Realtors & Brokers
+Property Management
+Property Finance
+Technology & IT
+Automation & Consulting
+Web Agencies
+Cybersecurity
+Event Management & Planning
+Vendor Management
+Travel & Tourism
+Non-profit & Community
+Customer case
+BioAge Skincare provided 24/7 customer service and increased sales by 30% with Kommo.
+Read the case
+Customer case
+Cosmichrome managed distributors in 6 markets with 60% boost in all business areas using Kommo.
+Read the case
+Customer case
+Brainshock’s online sommelier training went international using Kommo.
+Read the case
+Customer case
+GORO automated 80% of lead acquisition and boosted sales efficiency by 70% with Kommo.
+Read the case
+Customer case
+Benexia eliminated slow replies and increased sales by 67% with Kommo AI agent.
+Read the case
+Customer case
+Wedding.net fastened their workflow and shortened their sales cycle by 30% with Kommo.
+Read the case
+View pricing plans
+Contact support
+Get premium help
+Hire an expert partner
+EN
+English
+Español (Latinoamérica)
+Português (BR)
+Bahasa Indonesia (ID)
+Turkish (TR)
+Sign up
+Go to account
+Log in
+Get a demo
+Lang
+Get a demo
+Pricing
+English
+Español (Latinoamérica)
+Português (BR)
+Bahasa Indonesia (ID)
+Turkish (TR)
+Get a demo
+Log in
+Log in
+Sign up
+Sign up
+Go to account
+Go to account
+Vulnerability Disclosure Program
+Thank you for your interest in keeping Kommo and our customers safe. We are committed to protecting customers, users, and their clients’ data, ensuring the stability of our platform, and responding to potential security risks in a timely and responsible manner. This Vulnerability Disclosure Program (VDP) offers security researchers, customers, and other stakeholders clear and accessible guidance on reporting potential vulnerabilities.
+If you are ever unsure whether your intended research is consistent with this Program, please contact us through the official reporting channels before proceeding.
+Safe Harbor, Non-Reliance and Voluntary Participation
+For this VDP, acting in 'good faith' means conducting security research with the intent to comply with this Program and without malicious purpose. This includes accessing software solely to test or investigate a security flaw or vulnerability and disclosing findings in accordance with this VDP.
+If you make a good faith effort to comply with this Program during your security research, we will consider your research to be authorized. We will not initiate or support legal action, to the extent legally permissible. We will work with you to understand and resolve the issue promptly. Should legal action be initiated by a third party against you for activities that were conducted in accordance with this program, once requested, we will make this authorization known.
+This authorization applies only to systems and services owned or controlled by Kommo and expressly within scope. It does not authorize testing of third-party systems or services.
+You must stop testing once sufficient evidence has been obtained to demonstrate the vulnerability.
+Please note that this VDP does not create any contractual relationship, employment relationship, or agency between you and us, and does not confer any rights upon third parties. Participation in this voluntary Program does not entitle you to financial compensation, rewards, or any other form of remuneration. However, we may, at our sole discretion, offer such compensation or rewards, without any obligation to do so, even if a reported vulnerability has been verified or remediated. Any acknowledgment, thank-you, or public recognition we choose to extend, subject to your prior consent where applicable, is also discretionary. Providing compensation, rewards, or recognition in one case does not establish a precedent or obligation for any future reports.
+Scope
+Before you begin testing, please review the scope of this VDP carefully. The scope of this Program is limited to the systems and services expressly listed below. Any findings that fall outside this scope, or that are otherwise excluded, will not be processed.
+In-scope services and infrastructure
+The following systems and services are authorized for testing under this VDP:
+The latest public release of our web application and infrastructure:
+https://www.kommo.com
+API endpoints;
+Mobile applications;
+Authentication services;
+Public APIs (see
+https://developers.kommo.com/
+to learn more);
+Documented subdomains (*.kommo.com);
+SaaS infrastructure explicitly controlled by the company;
+Publicly accessible services;
+Integrations operated by the company;
+AI-powered features and components, including recommendation engines, automated data processing, and natural language processing (NLP) modules.
+Out of Scope Findings
+The following issues are considered out of scope and should not be reported under this VDP:
+All findings coming from automated tools or scripts, unless accompanied by a working proof of concept that demonstrates actual exploitability.
+Missing “best practices” or other guidelines without a clear, demonstrable security impact.
+Missing cookie flags on non-sensitive cookies.
+Reports of insecure SSL/TLS ciphers, unless accompanied with working proof of concept.
+Reports of how you can learn whether a given client can authenticate to a Kommo product or service.
+Reports of mappings between code names and client names, unless the disclosure demonstrates a security vulnerability or a material risk to the confidentiality of customer information.
+Reports of simple IP or port scanning.
+Missing HTTP headers (e.g. lack of HSTS).
+Email security best practices or controls (e.g. SPF, DKIM, DMARC).
+Clickjacking or self-XSS, unless accompanied by a working proof of concept demonstrating user impact beyond self.
+Reports of publicly resolvable or accessible DNS records for internal hosts or infrastructure, unless the records expose sensitive internal information that could directly lead to exploitation.
+Vulnerabilities in third-party products not integrated or distributed by Kommo.
+Issues in systems or domains clearly not owned or operated by Kommo.
+Reports of violations of any laws or breach of any agreements (or any reports of the same).
+General content-policy bypasses or jailbreaks without a demonstrable safety or abuse impact (e.g., causing the model to use rude language) are not considered in scope.
+Guidelines
+While conducting research, we expect you to:
+Notify us as soon as possible after you discover a real or potential security issue.
+Avoid privacy violations, degradation of user experience, disruption to production systems, and destruction or manipulation of data. If you unintentionally access customer data, stop testing, do not copy or further access the data, securely delete any temporary copies, and notify us immediately through the reporting channel.
+Only use exploits to the extent necessary to confirm a vulnerability’s presence.
+While conducting research, you may create and use multiple accounts or tenants that you control for the purpose of testing authorization boundaries, provided you don’t intentionally access another customer's real production data.
+Unauthorized Testing Methodologies and Actions
+The following testing methods and actions are strictly prohibited under this VDP:
+Disruptive attacks: Attacks designed or likely to degrade, deny, or adversely impact in-scope services or user experience, including but not limited to Denial of Service (DoS), Distributed Denial of Service (DDoS), brute force, password spraying, spam, traffic flooding, or mass account creation;
+Data tampering: Attempts to destroy, corrupt, or make unreadable any data or information that does not belong to you. This includes, but is not limited to, destructive file operations, attempts to dump production databases, or any other action that could compromise data integrity;
+Credential-based attacks: Testing or validating stolen credentials, credential reuse, account takeover (ATO), hijacking, or other credential-based techniques;
+Social engineering and physical attacks: Performing physical, social engineering, or electronic attacks against our personnel, offices, wireless networks, or property. This includes, but is not limited to, attempting to obtain secrets from employees, impersonation of employees or customers, and phishing;
+Unauthorized system access: Intentionally accessing data or information that does not belong to you beyond the minimum viable access necessary to demonstrate a vulnerability. This includes attempting to access other customers' tenants or production systems;
+Attacks on out-of-scope systems: Performing attacks on any systems not explicitly listed as authorized and in-scope;
+Reconnaissance without proof of vulnerability: Software or infrastructure banner grabbing, fingerprinting, or reconnaissance activities that do not lead to a proven vulnerability;
+CAPTCHA bypass at scale: Attempting to bypass CAPTCHA controls or other anti-automation mechanisms at scale;
+When testing AI features: Automated high-volume prompt injection testing that could degrade service performance, testing that violates third-party terms of service (e.g., OpenAI, Anthropic), attempting to modify or corrupt training data or model parameters;
+Compromising privacy or safety: Do not compromise the privacy or safety of our customers or the operation of our services. Such activity will be treated as illegal;
+Violating laws or agreements: Comply with all applicable laws and our Terms of Use, subject to the exceptions provided by this VDP's Safe Harbor;
+Introducing malware: Introducing malware, viruses, or other malicious code into our systems;
+Unauthorized sharing of access: sharing, transferring, or otherwise enabling third parties to use credentials, access tokens, active sessions, or access privileges obtained through a vulnerability or without authorization;
+Introduction of vulnerabilities: Creating or introducing security issues — for example, modifying a library we rely on to include a vulnerability solely for the purpose of receiving a reward;
+Email-based attacks: Attacks related to email servers, email protocols, email security controls (e.g., SPF, DMARC, DKIM), or email spam;
+Domain-based abuse: Domain-based phishing, typosquatting, punycode attacks, bitflips, or other similar techniques;
+Third-party security issues: Security issues in third-party applications, services, or dependencies that integrate with our products or infrastructure, unless accompanied by a demonstrable proof of concept specific to our environment;
+Low-quality reports: Do not submit a high volume of low-quality reports;
+Causing harm or hindering performance: Do not cause any harm or hinder application fluency;
+Restricted Data Access: Do not access, download, copy, modify, retain, or disclose customer data except to the minimum extent technically necessary to demonstrate the vulnerability;
+Reporting
+If you believe you have found a vulnerability, please submit a report to:
+security@kommo.com
+Reports may be submitted anonymously. However, providing contact information allows us to communicate with you throughout the validation and remediation process.
+To enable a timely and effective assessment, please ensure that your report contains the following information:
+The specific product or service affected.
+A clear and comprehensive description of the vulnerability.
+Detailed steps to reproduce the issue, or a working proof-of-concept (e.g., code snippets, step-by-step instructions, or video demonstrations), if applicable.
+A realistic attack scenario and an assessment of the potential impact.
+Suggested mitigation or remediation measures, where known.
+Any time constraints relevant to the disclosure (e.g., a planned public presentation or publication date).
+For AI-related issues, include: the affected feature, reproducible steps (if reliably reproducible), evidence of harm or disallowed action, and indication of whether the issue involves third-party prompt injection, data leakage, or exposure of proprietary information.
+We appreciate the reporter's severity assessment, but the final severity rating is determined by Kommo based on our internal policies. Use of a specific scoring system (e.g., CVSS) is optional. We reserve the right to adjust severity ratings based on our own analysis.
+Please refrain from including third-party personal data (PII) in your report. Supporting materials such as screenshots and videos are welcome, provided they supplement the written description and do not serve as a substitute for it.
+A well-prepared report is specific, reproducible, and accurately reflects the severity of the issue — neither overstating nor understating the impact.
+How We Handle Reports
+Upon receipt of a report, we will:
+Acknowledge receipt within 5 business days.
+Review and validate the reported issue within 15 business days. (Please note that this timeframe is indicative and may be extended on a case-by-case basis due to the complexity of the issue, the need for additional information, or other relevant factors. The 15-day period is not a binding contractual commitment and does not create any obligation to assess the report within that timeframe)
+Conduct an initial severity assessment.
+Contact you should further information be required.
+Confidentiality and Public Disclosure Restrictions
+Information relating to a vulnerability reported under this VDP, including its existence, technical details, proof-of-concept materials and remediation status, must not be publicly disclosed or shared with any third party without Kommo's prior written approval, including after the vulnerability has been remediated. Following remediation, you may request Kommo's approval for public disclosure. Kommo will consider such requests on a case-by-case basis, taking into account the security of its customers, the sensitivity of the affected systems or data, and any continuing risk associated with disclosure.
+Unless and until Kommo expressly authorizes disclosure in writing, all such information shall be treated as confidential under this VDP. Any unauthorized disclosure of such information constitutes a material violation of this VDP and falls outside the scope of the Safe Harbor protections provided by Kommo. Such violation will result in the termination of the researcher's eligibility for Safe Harbor protection with respect to any subsequent research activities, unless Kommo expressly authorizes their resumption in writing. This shall not retroactively affect Safe Harbor protections applicable to prior research conducted in compliance with this VDP or restrict disclosures required or protected by applicable law.
+Handling of Vulnerability Reports and Personal Data
+We treat all vulnerability reports as confidential and handle submitted information in accordance with our Privacy Policy (
+https://www.kommo.com/privacy/
+). We shall use personal data, if provided in your report, solely for:
+Communicating with you about the report.
+Processing and documenting the vulnerability.
+Meeting our legal obligations (e.g., incident reporting, where applicable).
+We will retain report-related data only as long as necessary for these purposes or as required by law.
+Program Updates
+We may update this Vulnerability Disclosure Program from time to time, for example to reflect new products, processes, or legal requirements. The latest version of the Program will always be available at the published URL. Material changes will be identified by the effective date displayed on this page.
+We assume that vulnerabilities will be found indefinitely into the future, yet we work to ensure that any remaining vulnerabilities cause minimal harm to our users and systems.
+Date of Last Revision: December 8, 2026
+What’s Kommo?
+Kommo overview
+CRM pipeline
+Chat inbox
+Salesbot
+Channels
+WhatsApp CRM
+Instagram CRM
+TikTok CRM
+All channels
+Partners
+Find a partner
+Become a partner
+Submit a request
+Resources
+Get a demo
+Kommo blog
+Knowledge base
+Support
+API & SDK
+Guides
+WhatsApp CRM
+TikTok CRM
+Instagram CRM
+Integrated apps
+Featured apps
+Messengers & SMS
+All integrations
+Why Kommo?
+Pricing
+Client reviews
+Customer cases
+Free tools
+WhatsApp link generator
+WhatsApp QR generator
+Free QR code generator
+WhatsApp pricing calculator
+Contact us
+Chat in WhatsApp
+Chat in Facebook
+Call: +1-830-580-3077
+Text message us
+Email us
+Legal
+Terms
+Security
+Vulnerability program
+Google disclosure
+Privacy policy
+Subprocessors list
+Refund policy
+Kommo AI terms
+Official partners
+English
+English
+Español (Latinoamérica)
+Português (BR)
+Bahasa Indonesia (ID)
+Turkish (TR)
+English
+English
+Español (Latinoamérica)
+Português (BR)
+Bahasa Indonesia (ID)
+Turkish (TR)
+QSOFT LLC © 2009-2027. All rights reserved.
+We use cookies and similar technologies to run, analyze & improve our site
+Learn more
+Accept
+Try Kommo AI for free
